@@ -24,7 +24,7 @@ lol no one uses hail of blades
 
 ![Aftershock](http://opgg-static.akamaized.net/images/lol/perk/8439.png) ![](http://opgg-static.akamaized.net/images/lol/item/3190.png) ![](http://opgg-static.akamaized.net/images/lol/item/3401.png) ![](http://opgg-static.akamaized.net/images/lol/item/3107.png)
 
-![Guardian](http://opgg-static.akamaized.net/images/lol/perk/8465.png) ![](http://opgg-static.akamaized.net/images/lol/item/3107.png) ![](http://opgg-static.akamaized.net/images/lol/item/3190.png) ![](http://opgg-static.akamaized.net/images/lol/item/3401.png)
+![Guardian](https://vignette.wikia.nocookie.net/leagueoflegends/images/4/4a/Guardian_rune.png) ![](http://opgg-static.akamaized.net/images/lol/item/3107.png) ![](http://opgg-static.akamaized.net/images/lol/item/3190.png) ![](http://opgg-static.akamaized.net/images/lol/item/3401.png)
 
 ![Glacial Augment](http://opgg-static.akamaized.net/images/lol/perk/8351.png) ![](http://opgg-static.akamaized.net/images/lol/item/3194.png) ![](http://opgg-static.akamaized.net/images/lol/item/3110.png) ![](http://opgg-static.akamaized.net/images/lol/item/3800.png)
 
