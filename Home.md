@@ -1,33 +1,23 @@
-![Press the Attack](http://opgg-static.akamaized.net/images/lol/perk/8005.png) ![](http://opgg-static.akamaized.net/images/lol/item/3094.png) ![](http://opgg-static.akamaized.net/images/lol/item/3153.png) ![](http://opgg-static.akamaized.net/images/lol/item/3071.png)
+<img alt='Press the Attack' src=http://opgg-static.akamaized.net/images/lol/perk/8005.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3094.png) ![](http://opgg-static.akamaized.net/images/lol/item/3153.png) ![](http://opgg-static.akamaized.net/images/lol/item/3071.png)
+<img alt='Lethal Tempo' src=http://opgg-static.akamaized.net/images/lol/perk/8008.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3031.png) ![](http://opgg-static.akamaized.net/images/lol/item/3094.png) ![](http://opgg-static.akamaized.net/images/lol/item/3095.png)
 
-![Lethal Tempo](http://opgg-static.akamaized.net/images/lol/perk/8008.png) ![](http://opgg-static.akamaized.net/images/lol/item/3031.png) ![](http://opgg-static.akamaized.net/images/lol/item/3094.png) ![](http://opgg-static.akamaized.net/images/lol/item/3095.png)
+<img alt='Fleet Footwork' src=http://opgg-static.akamaized.net/images/lol/perk/8021.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3095.png) ![](http://opgg-static.akamaized.net/images/lol/item/3031.png) ![](http://opgg-static.akamaized.net/images/lol/item/3094.png)
+<img alt='Conqueror' src=http://opgg-static.akamaized.net/images/lol/perk/8010.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3053.png) ![](http://opgg-static.akamaized.net/images/lol/item/3078.png) ![](http://opgg-static.akamaized.net/images/lol/item/3748.png)
 
-![Fleet Footwork](http://opgg-static.akamaized.net/images/lol/perk/8021.png) ![](http://opgg-static.akamaized.net/images/lol/item/3095.png) ![](http://opgg-static.akamaized.net/images/lol/item/3031.png) ![](http://opgg-static.akamaized.net/images/lol/item/3094.png)
+<img alt='Electrocute' src=http://opgg-static.akamaized.net/images/lol/perk/8112.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/3165.png) ![](http://opgg-static.akamaized.net/images/lol/item/3071.png)
+<img alt='Predator' src=http://opgg-static.akamaized.net/images/lol/perk/8124.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3165.png) ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/1402.png)
 
-![Conqueror](http://opgg-static.akamaized.net/images/lol/perk/8010.png) ![](http://opgg-static.akamaized.net/images/lol/item/3053.png) ![](http://opgg-static.akamaized.net/images/lol/item/3078.png) ![](http://opgg-static.akamaized.net/images/lol/item/3748.png)
+<img alt='Dark Harvest' src=http://opgg-static.akamaized.net/images/lol/perk/8128.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3147.png) ![](http://opgg-static.akamaized.net/images/lol/item/3142.png) ![](http://opgg-static.akamaized.net/images/lol/item/1412.png)
+<img alt='Hail of Blades' src=https://vignette.wikia.nocookie.net/leagueoflegends/images/2/2e/Hail_of_Blades_rune.png height=100 width=100>lol no one uses hail of blades
 
-![Electrocute](http://opgg-static.akamaized.net/images/lol/perk/8112.png) ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/3165.png) ![](http://opgg-static.akamaized.net/images/lol/item/3071.png)
+<img alt='Summon Aery' src=http://opgg-static.akamaized.net/images/lol/perk/8214.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3285.png) ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/3092.png)
+<img alt='Arcane Comet' src=http://opgg-static.akamaized.net/images/lol/perk/8229.png width=100 height=100> ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/3027.png) ![](http://opgg-static.akamaized.net/images/lol/item/3100.png)
+<img alt='Phase Rush' src=http://opgg-static.akamaized.net/images/lol/perk/8230.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3053.png) ![](http://opgg-static.akamaized.net/images/lol/item/3078.png) ![](http://opgg-static.akamaized.net/images/lol/item/1412.png)
 
-![Predator](http://opgg-static.akamaized.net/images/lol/perk/8124.png) ![](http://opgg-static.akamaized.net/images/lol/item/3165.png) ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/1402.png)
+<img alt='Grasp of the Undying' src=http://opgg-static.akamaized.net/images/lol/perk/8437.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3053.png) ![](http://opgg-static.akamaized.net/images/lol/item/3078.png) ![](http://opgg-static.akamaized.net/images/lol/item/3142.png)
+<img alt='Aftershock' src=http://opgg-static.akamaized.net/images/lol/perk/8439.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3190.png) ![](http://opgg-static.akamaized.net/images/lol/item/3401.png) ![](http://opgg-static.akamaized.net/images/lol/item/3107.png)
+<img alt='Guardian' src=https://vignette.wikia.nocookie.net/leagueoflegends/images/4/4a/Guardian_rune.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3107.png) ![](http://opgg-static.akamaized.net/images/lol/item/3190.png) ![](http://opgg-static.akamaized.net/images/lol/item/3401.png)
 
-![Dark Harvest](http://opgg-static.akamaized.net/images/lol/perk/8128.png) ![](http://opgg-static.akamaized.net/images/lol/item/3147.png) ![](http://opgg-static.akamaized.net/images/lol/item/3142.png) ![](http://opgg-static.akamaized.net/images/lol/item/1412.png)
-
-lol no one uses hail of blades
-
-![Summon Aery](http://opgg-static.akamaized.net/images/lol/perk/8214.png) ![](http://opgg-static.akamaized.net/images/lol/item/3285.png) ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/3092.png)
-
-![Arcane Comet](http://opgg-static.akamaized.net/images/lol/perk/8229.png) ![](http://opgg-static.akamaized.net/images/lol/item/3157.png) ![](http://opgg-static.akamaized.net/images/lol/item/3027.png) ![](http://opgg-static.akamaized.net/images/lol/item/3100.png)
-
-![Phase Rush](http://opgg-static.akamaized.net/images/lol/perk/8230.png) ![](http://opgg-static.akamaized.net/images/lol/item/3053.png) ![](http://opgg-static.akamaized.net/images/lol/item/3078.png) ![](http://opgg-static.akamaized.net/images/lol/item/1412.png)
-
-![Grasp of the Undying](http://opgg-static.akamaized.net/images/lol/perk/8437.png) ![](http://opgg-static.akamaized.net/images/lol/item/3053.png) ![](http://opgg-static.akamaized.net/images/lol/item/3078.png) ![](http://opgg-static.akamaized.net/images/lol/item/3142.png)
-
-![Aftershock](http://opgg-static.akamaized.net/images/lol/perk/8439.png) ![](http://opgg-static.akamaized.net/images/lol/item/3190.png) ![](http://opgg-static.akamaized.net/images/lol/item/3401.png) ![](http://opgg-static.akamaized.net/images/lol/item/3107.png)
-
-![Guardian](https://vignette.wikia.nocookie.net/leagueoflegends/images/4/4a/Guardian_rune.png) ![](http://opgg-static.akamaized.net/images/lol/item/3107.png) ![](http://opgg-static.akamaized.net/images/lol/item/3190.png) ![](http://opgg-static.akamaized.net/images/lol/item/3401.png)
-
-![Glacial Augment](http://opgg-static.akamaized.net/images/lol/perk/8351.png) ![](http://opgg-static.akamaized.net/images/lol/item/3194.png) ![](http://opgg-static.akamaized.net/images/lol/item/3110.png) ![](http://opgg-static.akamaized.net/images/lol/item/3800.png)
-
-![Kleptomancy](http://opgg-static.akamaized.net/images/lol/perk/8359.png) ![](http://opgg-static.akamaized.net/images/lol/item/3025.png) ![](http://opgg-static.akamaized.net/images/lol/item/3153.png) ![](http://opgg-static.akamaized.net/images/lol/item/3004.png)
-
-![Unsealed Spellbook](http://opgg-static.akamaized.net/images/lol/perk/8360.png) ![](http://opgg-static.akamaized.net/images/lol/item/3194.png) ![](http://opgg-static.akamaized.net/images/lol/item/3800.png) ![](http://opgg-static.akamaized.net/images/lol/item/3071.png)
+<img alt='Glacial Augment' src=http://opgg-static.akamaized.net/images/lol/perk/8351.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3194.png) ![](http://opgg-static.akamaized.net/images/lol/item/3110.png) ![](http://opgg-static.akamaized.net/images/lol/item/3800.png)
+<img alt='Kleptomancy' src=http://opgg-static.akamaized.net/images/lol/perk/8359.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3025.png) ![](http://opgg-static.akamaized.net/images/lol/item/3153.png) ![](http://opgg-static.akamaized.net/images/lol/item/3004.png)
+<img alt='Unsealed Spellbook' src=http://opgg-static.akamaized.net/images/lol/perk/8360.png height=100 width=100> ![](http://opgg-static.akamaized.net/images/lol/item/3194.png) ![](http://opgg-static.akamaized.net/images/lol/item/3800.png) ![](http://opgg-static.akamaized.net/images/lol/item/3071.png)
